@@ -451,6 +451,91 @@ Concepto de plataforma de gestión logística orientada al seguimiento de unidad
 
 ## 🤝 Conecta conmigo
 
+### Native Android Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=androidstudio,java,kotlin,gradle" height="58" alt="Android Development">
+
+</div>
+
+- Android nativo con Java.
+- Android Studio e IntelliJ IDEA.
+- Android SDK y Android API.
+- AndroidManifest.xml y configuración de aplicaciones.
+- Activities, Services y BroadcastReceivers.
+- Intents y PendingIntents.
+- Application Context y Activity Lifecycle.
+- Arquitectura cliente-servidor para Android.
+- Comunicación mediante HTTP y WebSockets.
+- Integración con APIs REST.
+- Manejo de permisos normales, especiales y runtime.
+- Servicios en segundo plano y Foreground Services.
+- Notificaciones y ejecución de tareas.
+- Persistencia y almacenamiento local.
+- Depuración con Logcat y Android Debug Bridge (ADB).
+- Gradle y gestión de dependencias.
+
+### Android System Programming
+
+Desarrollo de aplicaciones que interactúan con componentes y capacidades del sistema operativo Android.
+
+| Componente | Aplicación |
+|---|---|
+| BroadcastReceiver | Recepción de eventos del sistema |
+| BootReceiver | Gestión de eventos de inicio del dispositivo |
+| WakeLock | Administración temporal del estado de energía |
+| Foreground Service | Procesos continuos visibles para el usuario |
+| AccessibilityService | Funciones de accesibilidad y asistencia |
+| DevicePolicyManager | Administración de políticas del dispositivo |
+| Runtime Permissions | Solicitud y gestión de permisos |
+| NotificationManager | Notificaciones del sistema |
+| PowerManager | Administración de energía |
+| WorkManager | Programación de tareas persistentes |
+
+### Android Permissions & Device Management
+
+- Gestión de permisos en tiempo de ejecución.
+- Android Manifest y declaraciones de permisos.
+- Acceso a ubicación, red y almacenamiento según autorización.
+- Administración de permisos especiales.
+- DevicePolicyManager y políticas empresariales.
+- Android Enterprise y conceptos de MDM.
+- Device Owner y Profile Owner.
+- Administración de dispositivos corporativos.
+- Políticas de seguridad y restricciones empresariales.
+- Gestión del ciclo de vida de aplicaciones.
+
+### Android Client-Server Architecture
+
+Desarrollo de aplicaciones Android conectadas a servicios backend y plataformas de administración.
+
+- Comunicación cliente-servidor.
+- WebSockets bidireccionales.
+- APIs REST y JSON.
+- Autenticación y autorización.
+- Sincronización de información.
+- Gestión de conexiones y reconexión.
+- Notificaciones y eventos en tiempo real.
+- Monitoreo de estado de conexión.
+- Manejo de errores y concurrencia.
+- Integración con servicios cloud.
+
+### Background Execution & Power Management
+
+- Android Services.
+- Foreground Services.
+- BroadcastReceiver.
+- BOOT_COMPLETED.
+- WakeLock y PowerManager.
+- WorkManager.
+- AlarmManager.
+- Gestión del ciclo de vida.
+- Optimización de batería.
+- Restricciones de ejecución en segundo plano.
+
+
+
 <div align="center">
 
 <a href="https://github.com/whaomi23">
